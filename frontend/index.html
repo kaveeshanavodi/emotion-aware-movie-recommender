@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emotion-Aware Movie Recommender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎬 Emotion-Aware Movie Recommender</h1>
+      <p>Pick a movie and your mood to get smart recommendations.</p>
+    </header>
+
+    <section class="controls">
+      <div class="field">
+        <label for="movie">Movie title</label>
+        <input id="movie" type="text" placeholder="e.g. Inception" list="movie-list" />
+        <datalist id="movie-list"></datalist>
+      </div>
+
+      <div class="field">
+        <label for="mood">Mood</label>
+        <select id="mood">
+          <option value="happy">Happy</option>
+          <option value="sad">Sad</option>
+          <option value="adventurous">Adventurous</option>
+          <option value="romantic">Romantic</option>
+          <option value="scared">Scared</option>
+          <option value="thoughtful">Thoughtful</option>
+        </select>
+      </div>
+
+      <div class="field small">
+        <label for="topN">Top results</label>
+        <input id="topN" type="number" min="1" max="20" value="5" />
+      </div>
+
+      <button id="recommendBtn">Recommend</button>
+    </section>
+
+    <section class="status">
+      <p id="statusText">Ready.</p>
+    </section>
+
+    <section class="results">
+      <h2>Recommendations</h2>
+      <div id="resultsContainer"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
